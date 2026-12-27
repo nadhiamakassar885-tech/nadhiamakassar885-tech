@@ -1,0 +1,60 @@
+name: Update Profil
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profil
+  cancel-in-progress: true
+
+jobs:
+  grafik-3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buat grafik 3D
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Warnai jadi rose pink
+        run: sed -i 's|</svg>|<style>:root{filter:hue-rotate(220deg) saturate(0.65) brightness(1.15)}</style></svg>|' profile-3d-contrib/profile-night-green.svg
+
+      - name: Simpan hasil
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib
+          git diff --staged --quiet || git commit -m "Perbarui grafik 3D"
+          git push
+
+  ular:
+    needs: grafik-3d
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Buat animasi
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#d98897&color_dots=#f5ebe9,#f4cfc4,#e8b4a6,#d98897,#9c5565
+            dist/snake-dark.svg?color_snake=#e8b4a6&color_dots=#1a1418,#512935,#7a3e4c,#b86b7b,#d98897
+
+      - name: Simpan ke branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
