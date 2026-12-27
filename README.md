@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-pink.svg" width="100%" alt="Nadhia Makassar, Developer Website Mobile" />
+<img src="./banner-pink (1).svg" width="100%" alt="Nadhia Makassar, Developer Website Mobile" />
 
 
 <br />
