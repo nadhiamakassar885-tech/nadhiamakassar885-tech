@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-pink.svg" width="100%" alt="Nadhia Makassar, Web Developer dan UI/UX Designer" />
+<img src="./banner-pink.svg" width="100%" alt="Nadhia Makassar, Developer Website Mobile" />
 
 
 <br />
@@ -21,7 +21,7 @@
 <?php
 $nadhia = [
     "jurusan"  => "Teknik Informatika",
-    "role"     => "Web Developer & UI/UX Designer",
+    "role"     => "Developer • Website • Mobile",
     "fokus"    => ["Sistem Informasi", "Aplikasi Web"],
     "terbuka"  => "Kolaborasi dan proyek",
 ];
