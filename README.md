@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Andiadev, Web Developer" />
+<img src="./banner-pink.svg" width="100%" alt="Nadhia Makassar, Web Developer dan UI/UX Designer" />
 
 
 <br />
 
-[![Website](https://img.shields.io/badge/Portfolio-Kunjungi-B8892B?style=for-the-badge&logo=googlechrome&logoColor=white)](http://nadhia-makassar.my.id/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-B8892B?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nadiaaamks_)
-[![Email](https://img.shields.io/badge/Email-Hubungi-17213B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhiamakassar885@gmail.com)
+[![Website](https://img.shields.io/badge/Portfolio-Kunjungi-D98897?style=for-the-badge&logo=googlechrome&logoColor=white)](http://nadhia-makassar.my.id/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-D98897?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nadiaaamks_)
+[![Email](https://img.shields.io/badge/Email-Hubungi-C9788A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadhiamakassar885@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=nadhiamakassar885-tech&style=for-the-badge&color=B8892B&label=PENGUNJUNG" alt="Jumlah pengunjung" />
+<img src="https://komarev.com/ghpvc/?username=nadhiamakassar885-tech&style=for-the-badge&color=D98897&label=PENGUNJUNG" alt="Jumlah pengunjung" />
 
 </div>
 
@@ -19,9 +19,9 @@
 
 ```php
 <?php
-$andiadev = [
+$nadhia = [
     "jurusan"  => "Teknik Informatika",
-    "role"     => "Web Developer",
+    "role"     => "Web Developer & UI/UX Designer",
     "fokus"    => ["Sistem Informasi", "Aplikasi Web"],
     "terbuka"  => "Kolaborasi dan proyek",
 ];
@@ -30,7 +30,7 @@ $andiadev = [
 ## Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PHP-0D1428?style=for-the-badge&logo=php&logoColor=E8C66A" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-0D1428?style=for-the-badge&logo=mysql&logoColor=E8C66A" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML5-0D1428?style=for-the-badge&logo=html5&logoColor=E8C66A" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0D1428?style=for-the-badge&logo=css&logoColor=E8C66A" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-0D1428?style=for-the-badge&logo=javascript&logoColor=E8C66A" alt="JavaScript" /> <img src="https://img.shields.io/badge/Bootstrap-0D1428?style=for-the-badge&logo=bootstrap&logoColor=E8C66A" alt="Bootstrap" /> <img src="https://img.shields.io/badge/Git-0D1428?style=for-the-badge&logo=git&logoColor=E8C66A" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0D1428?style=for-the-badge&logo=github&logoColor=E8C66A" alt="GitHub" />
+  <img src="https://img.shields.io/badge/PHP-D98897?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-D98897?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/HTML5-D98897?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-D98897?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-D98897?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Bootstrap-D98897?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" /> <img src="https://img.shields.io/badge/Git-D98897?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-D98897?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
 ## Proyek Unggulan
@@ -42,7 +42,7 @@ $andiadev = [
 ### Sistem Informasi PKBM
 Informasi sekolah dan pendaftaran peserta secara online.
 
-<a href="https://github.com/nadhiamakassar885-tech/sistem-informasi-trisulan-kusuma-pkbm"><img src="https://img.shields.io/badge/Lihat_Repository-B8892B?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Sistem Informasi PKBM" /></a>
+<a href="https://github.com/nadhiamakassar885-tech/sistem-informasi-trisulan-kusuma-pkbm"><img src="https://img.shields.io/badge/Lihat_Repository-D98897?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Sistem Informasi PKBM" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -50,7 +50,7 @@ Informasi sekolah dan pendaftaran peserta secara online.
 ### Sistem Pengaduan
 Menyampaikan dan memantau pengaduan secara online.
 
-<a href="https://github.com/nadhiamakassar885-tech/Sistem-Pengaduan"><img src="https://img.shields.io/badge/Lihat_Repository-B8892B?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Sistem Pengaduan" /></a>
+<a href="https://github.com/nadhiamakassar885-tech/Sistem-Pengaduan"><img src="https://img.shields.io/badge/Lihat_Repository-D98897?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Sistem Pengaduan" /></a>
 
 </td>
 </tr>
@@ -60,7 +60,7 @@ Menyampaikan dan memantau pengaduan secara online.
 ### Pengangkutan Sampah
 Mengelola dan memantau layanan sampah setiap RT.
 
-<a href="https://github.com/nadhiamakassar885-tech/Sistem-Pengangkutan-Sampah"><img src="https://img.shields.io/badge/Lihat_Repository-B8892B?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Pengangkutan Sampah" /></a>
+<a href="https://github.com/nadhiamakassar885-tech/Sistem-Pengangkutan-Sampah"><img src="https://img.shields.io/badge/Lihat_Repository-D98897?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Pengangkutan Sampah" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +68,7 @@ Mengelola dan memantau layanan sampah setiap RT.
 ### Ahmad Taylor
 Pemesanan dan pengelolaan jahitan.
 
-<a href="https://github.com/nadhiamakassar885-tech/Ahmadtaylor"><img src="https://img.shields.io/badge/Lihat_Repository-B8892B?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Ahmad Taylor" /></a>
+<a href="https://github.com/nadhiamakassar885-tech/Ahmadtaylor"><img src="https://img.shields.io/badge/Lihat_Repository-D98897?style=for-the-badge&logo=github&logoColor=white" alt="Lihat Ahmad Taylor" /></a>
 
 </td>
 </tr>
@@ -77,16 +77,13 @@ Pemesanan dan pengelolaan jahitan.
 ## Kontribusi 3D
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Grafik kontribusi 3D" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Grafik kontribusi 3D" />
 </div>
 
 ## Statistik
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nadhiamakassar885-tech&theme=github_dark" width="100%" alt="Detail profil" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nadhiamakassar885-tech&theme=github_dark" width="49%" alt="Bahasa per repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nadhiamakassar885-tech&theme=github_dark" width="49%" alt="Statistik" />
-  <img src="https://streak-stats.demolab.com?user=nadhiamakassar885-tech&theme=github_dark&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=nadhiamakassar885-tech&hide_border=true&background=FCE4E8&ring=B85C70&fire=B85C70&currStreakNum=4A1B29&sideNums=4A1B29&currStreakLabel=9C4A5E&sideLabels=9C4A5E&dates=9C4A5E" alt="Streak" />
 </div>
 
 ## Snake
@@ -98,4 +95,4 @@ Pemesanan dan pengelolaan jahitan.
   </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8892B,100:17213B&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D98897,100:C9788A&height=120&section=footer" width="100%" alt="" />
